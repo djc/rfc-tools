@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<reference anchor="I-D.ietf-quic-multipath" target="https://datatracker.ietf.org/doc/html/draft-ietf-quic-multipath-20">
+  <front>
+    <title>The ietf-quic-multipath Draft</title>
+      <author fullname="C. Omara" initials="C." surname="Omara"/>
+    <date day="28" month="June" year="2025"/>
+    <abstract>
+      <t>Abstract of draft-ietf-quic-multipath.</t>
+    </abstract>
+  </front>
+  <seriesInfo name="Internet-Draft" value="draft-ietf-quic-multipath-20"/>
+</reference>

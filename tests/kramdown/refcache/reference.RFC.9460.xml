@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<reference anchor="RFC9460" target="https://www.rfc-editor.org/info/rfc9460">
+  <front>
+    <title>Title of RFC 9460: A Protocol</title>
+      <author fullname="N. Thomson" initials="N." surname="Thomson"><organization/></author>
+    <date month="August" year="2022"/>
+      <abstract>
+        <t>This document describes protocol 9460 &amp; its uses.</t>
+      </abstract>
+  </front>
+  <seriesInfo name="RFC" value="9460"/>
+  <seriesInfo name="DOI" value="10.17487/RFC9460"/>
+</reference>

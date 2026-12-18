@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<reference xmlns:xi="http://www.w3.org/2001/XInclude" anchor="RFC0952" target="https://www.rfc-editor.org/info/rfc952">
+            <front>
+              <title>DoD Internet host table specification</title>
+              <author fullname="K. Harrenstien" initials="K." surname="Harrenstien"/>
+              <author fullname="M.K. Stahl" initials="M.K." surname="Stahl"/>
+              <author fullname="E.J. Feinler" initials="E.J." surname="Feinler"/>
+              <date month="October" year="1985"/>
+              <abstract>
+                <t>This RFC is the official specification of the format of the Internet Host Table. This edition of the specification includes minor revisions to RFC-810 which brings it up to date.</t>
+              </abstract>
+            </front>
+            <seriesInfo name="RFC" value="952"/>
+            <seriesInfo name="DOI" value="10.17487/RFC952"/>
+          </reference>

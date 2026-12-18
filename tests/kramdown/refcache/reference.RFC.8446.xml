@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<reference anchor="RFC8446" target="https://www.rfc-editor.org/info/rfc8446">
+  <front>
+    <title>Title of RFC 8446: A Protocol</title>
+      <author fullname="D. Omara" initials="D." surname="Omara"><organization>Example Corp</organization></author>
+    <date month="May" year="2004"/>
+      <abstract>
+        <t>This document describes protocol 8446 &amp; its uses.</t>
+      </abstract>
+  </front>
+  <seriesInfo name="RFC" value="8446"/>
+  <seriesInfo name="DOI" value="10.17487/RFC8446"/>
+</reference>

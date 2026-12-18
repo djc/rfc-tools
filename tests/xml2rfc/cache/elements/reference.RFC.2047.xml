@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<reference xmlns:xi="http://www.w3.org/2001/XInclude" anchor="RFC2047" target="https://www.rfc-editor.org/info/rfc2047">
+            <front>
+              <title>MIME (Multipurpose Internet Mail Extensions) Part Three: Message Header Extensions for Non-ASCII Text</title>
+              <author fullname="K. Moore" initials="K." surname="Moore"/>
+              <date month="November" year="1996"/>
+              <abstract>
+                <t>This particular document is the third document in the series. It describes extensions to RFC 822 to allow non-US-ASCII text data in Internet mail header fields. [STANDARDS-TRACK]</t>
+              </abstract>
+            </front>
+            <seriesInfo name="RFC" value="2047"/>
+            <seriesInfo name="DOI" value="10.17487/RFC2047"/>
+          </reference>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<reference anchor="RFC9000" target="https://www.rfc-editor.org/info/rfc9000">
+  <front>
+    <title>Title of RFC 9000: A Protocol</title>
+      <author fullname="P. Robert" initials="P." surname="Robert"><organization>Example Corp</organization></author>
+      <author fullname="T. Cohn-Gordon" initials="T." surname="Cohn-Gordon"/>
+    <date month="November" year="2002"/>
+      <abstract>
+        <t>This document describes protocol 9000 &amp; its uses.</t>
+      </abstract>
+  </front>
+  <seriesInfo name="RFC" value="9000"/>
+  <seriesInfo name="DOI" value="10.17487/RFC9000"/>
+</reference>

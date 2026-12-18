@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<reference anchor="RFC8174" target="https://www.rfc-editor.org/info/rfc8174">
+  <front>
+    <title>Title of RFC 8174: A Protocol</title>
+      <author fullname="D. Müller" initials="D." surname="Müller"><organization>Example Corp</organization></author>
+      <author fullname="T. Beurdouche" initials="T." surname="Beurdouche"><organization>Example Corp</organization></author>
+      <author fullname="M. Østergaard" initials="M." surname="Østergaard"><organization/></author>
+      <author fullname="C. Omara" initials="C." surname="Omara"/>
+    <date month="November" year="2022"/>
+  </front>
+  <seriesInfo name="BCP" value="14"/>
+    <seriesInfo name="RFC" value="8174"/>
+  <seriesInfo name="DOI" value="10.17487/RFC8174"/>
+</reference>

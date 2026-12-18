@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<reference anchor="I-D.ietf-mimi-arch" target="https://datatracker.ietf.org/doc/html/draft-ietf-mimi-arch-02">
+  <front>
+    <title>The ietf-mimi-arch Draft</title>
+      <author fullname="E. Robert" initials="E." surname="Robert"><organization/></author>
+      <author fullname="T. Iyengar" initials="T." surname="Iyengar"/>
+      <author fullname="S. Cohn-Gordon" initials="S." surname="Cohn-Gordon"><organization/></author>
+    <date day="14" month="April" year="2025"/>
+    <abstract>
+      <t>Abstract of draft-ietf-mimi-arch.</t>
+    </abstract>
+  </front>
+  <seriesInfo name="Internet-Draft" value="draft-ietf-mimi-arch-02"/>
+</reference>

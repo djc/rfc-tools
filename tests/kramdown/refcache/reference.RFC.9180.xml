@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<reference anchor="RFC9180" target="https://www.rfc-editor.org/info/rfc9180">
+  <front>
+    <title>Title of RFC 9180: A Protocol</title>
+      <author fullname="R. Omara" initials="R." surname="Omara"><organization>Example Corp</organization></author>
+      <author fullname="P. Østergaard" initials="P." surname="Østergaard"/>
+      <author fullname="E. Cohn-Gordon" initials="E." surname="Cohn-Gordon"/>
+    <date month="December" year="2005"/>
+  </front>
+  <seriesInfo name="RFC" value="9180"/>
+  <seriesInfo name="DOI" value="10.17487/RFC9180"/>
+</reference>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<reference anchor="RFC7748" target="https://www.rfc-editor.org/info/rfc7748">
+  <front>
+    <title>Title of RFC 7748: A Protocol</title>
+      <author fullname="S. Østergaard" initials="S." surname="Østergaard"><organization/></author>
+      <author fullname="E. Omara" initials="E." surname="Omara"><organization>Example Corp</organization></author>
+      <author fullname="T. Robert" initials="T." surname="Robert"><organization/></author>
+    <date month="January" year="2013"/>
+      <abstract>
+        <t>This document describes protocol 7748 &amp; its uses.</t>
+      </abstract>
+  </front>
+  <seriesInfo name="RFC" value="7748"/>
+  <seriesInfo name="DOI" value="10.17487/RFC7748"/>
+</reference>

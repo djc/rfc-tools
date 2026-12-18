@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<reference xmlns:xi="http://www.w3.org/2001/XInclude" anchor="RFC3345" target="https://www.rfc-editor.org/info/rfc3345">
+          <front>
+            <title>Border Gateway Protocol (BGP) Persistent Route Oscillation Condition</title>
+            <author fullname="D. McPherson" initials="D." surname="McPherson"/>
+            <author fullname="V. Gill" initials="V." surname="Gill"/>
+            <author fullname="D. Walton" initials="D." surname="Walton"/>
+            <author fullname="A. Retana" initials="A." surname="Retana"/>
+            <date month="August" year="2002"/>
+          </front>
+          <seriesInfo name="RFC" value="3345"/>
+          <seriesInfo name="DOI" value="10.17487/RFC3345"/>
+        </reference>

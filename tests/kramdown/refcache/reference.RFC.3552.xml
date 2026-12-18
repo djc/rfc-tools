@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<reference anchor="RFC3552" target="https://www.rfc-editor.org/info/rfc3552">
+  <front>
+    <title>Title of RFC 3552: A Protocol</title>
+      <author fullname="H. Omara" initials="H." surname="Omara"><organization/></author>
+    <date month="October" year="2010"/>
+  </front>
+  <seriesInfo name="RFC" value="3552"/>
+  <seriesInfo name="DOI" value="10.17487/RFC3552"/>
+</reference>

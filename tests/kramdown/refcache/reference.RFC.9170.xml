@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<reference anchor="RFC9170" target="https://www.rfc-editor.org/info/rfc9170">
+  <front>
+    <title>Title of RFC 9170: A Protocol</title>
+      <author fullname="B. Omara" initials="B." surname="Omara"><organization>Example Corp</organization></author>
+    <date month="July" year="2007"/>
+      <abstract>
+        <t>This document describes protocol 9170 &amp; its uses.</t>
+      </abstract>
+  </front>
+  <seriesInfo name="RFC" value="9170"/>
+  <seriesInfo name="DOI" value="10.17487/RFC9170"/>
+</reference>

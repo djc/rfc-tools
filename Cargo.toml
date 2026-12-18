@@ -1,0 +1,37 @@
+[package]
+name = "rfc-tools"
+version = "0.1.0"
+edition = "2024"
+description = "Tools for writing RFCs"
+
+[dependencies]
+anyhow = "1.0.105"
+clap = { version = "4.6.10", features = ["derive"] }
+instant-xml = "0.7.9"
+serde = { version = "1.0.230", features = ["derive"] }
+serde-saphyr = { version = "3.0.0", default-features = false, features = ["deserialize"] }
+thiserror = "2.0.21"
+unicode-normalization = "0.1.26"
+unicode_names2 = "4.0.0"
+winnow = "1"
+xmlparser = "0.13.6"
+
+[dev-dependencies]
+serde_json = "1.0.157"
+
+[lints.rust]
+elided_lifetimes_in_paths = "warn"
+trivial_numeric_casts = "warn"
+unnameable_types = "warn"
+unreachable_pub = "warn"
+unused_extern_crates = "warn"
+unused_import_braces = "warn"
+unused_qualifications = "warn"
+
+[lints.clippy]
+cloned_instead_of_copied = "warn"
+manual_let_else = "warn"
+needless_collect = "warn"
+or_fun_call = "warn"
+redundant_clone = "warn"
+use_self = "warn"

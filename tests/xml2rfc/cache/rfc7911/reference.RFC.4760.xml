@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<reference xmlns:xi="http://www.w3.org/2001/XInclude" anchor="RFC4760" target="https://www.rfc-editor.org/info/rfc4760">
+          <front>
+            <title>Multiprotocol Extensions for BGP-4</title>
+            <author fullname="T. Bates" initials="T." surname="Bates"/>
+            <author fullname="R. Chandra" initials="R." surname="Chandra"/>
+            <author fullname="D. Katz" initials="D." surname="Katz"/>
+            <author fullname="Y. Rekhter" initials="Y." surname="Rekhter"/>
+            <date month="January" year="2007"/>
+            <abstract>
+              <t>This document defines extensions to BGP-4 to enable it to carry routing information for multiple Network Layer protocols (e.g., IPv6, IPX, L3VPN, etc.). The extensions are backward compatible - a router that supports the extensions can interoperate with a router that doesn't support the extensions. [STANDARDS-TRACK]</t>
+            </abstract>
+          </front>
+          <seriesInfo name="RFC" value="4760"/>
+          <seriesInfo name="DOI" value="10.17487/RFC4760"/>
+        </reference>

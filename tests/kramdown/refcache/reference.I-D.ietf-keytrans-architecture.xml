@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<reference anchor="I-D.ietf-keytrans-architecture" target="https://datatracker.ietf.org/doc/html/draft-ietf-keytrans-architecture-17">
+  <front>
+    <title>The ietf-keytrans-architecture Draft</title>
+      <author fullname="G. Kent" initials="G." surname="Kent"><organization/></author>
+      <author fullname="N. Cohn-Gordon" initials="N." surname="Cohn-Gordon"><organization/></author>
+      <author fullname="M. Østergaard" initials="M." surname="Østergaard"><organization>Example Corp</organization></author>
+    <date day="17" month="August" year="2025"/>
+    <abstract>
+      <t>Abstract of draft-ietf-keytrans-architecture.</t>
+    </abstract>
+  </front>
+  <seriesInfo name="Internet-Draft" value="draft-ietf-keytrans-architecture-17"/>
+</reference>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<reference anchor="RFC7250" target="https://www.rfc-editor.org/info/rfc7250">
+  <front>
+    <title>Title of RFC 7250: A Protocol</title>
+      <author fullname="M. Rescorla" initials="M." surname="Rescorla"><organization/></author>
+    <date month="May" year="2000"/>
+  </front>
+  <seriesInfo name="RFC" value="7250"/>
+  <seriesInfo name="DOI" value="10.17487/RFC7250"/>
+</reference>

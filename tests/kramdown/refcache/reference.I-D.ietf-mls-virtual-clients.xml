@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<reference anchor="I-D.ietf-mls-virtual-clients" target="https://datatracker.ietf.org/doc/html/draft-ietf-mls-virtual-clients-03">
+  <front>
+    <title>The ietf-mls-virtual-clients Draft</title>
+      <author fullname="C. Omara" initials="C." surname="Omara"><organization>Example Corp</organization></author>
+    <date day="1" month="October" year="2025"/>
+    <abstract>
+      <t>Abstract of draft-ietf-mls-virtual-clients.</t>
+    </abstract>
+  </front>
+  <seriesInfo name="Internet-Draft" value="draft-ietf-mls-virtual-clients-03"/>
+</reference>

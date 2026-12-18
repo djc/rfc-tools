@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<reference anchor="RFC8620" target="https://www.rfc-editor.org/info/rfc8620">
+  <front>
+    <title>Title of RFC 8620: A Protocol</title>
+      <author fullname="M. Robert" initials="M." surname="Robert"><organization>Example Corp</organization></author>
+      <author fullname="J. Omara" initials="J." surname="Omara"><organization/></author>
+      <author fullname="C. Østergaard" initials="C." surname="Østergaard"><organization/></author>
+    <date month="November" year="2011"/>
+      <abstract>
+        <t>This document describes protocol 8620 &amp; its uses.</t>
+      </abstract>
+  </front>
+  <seriesInfo name="RFC" value="8620"/>
+  <seriesInfo name="DOI" value="10.17487/RFC8620"/>
+</reference>

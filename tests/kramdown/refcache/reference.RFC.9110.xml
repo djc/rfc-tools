@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<reference anchor="RFC9110" target="https://www.rfc-editor.org/info/rfc9110">
+  <front>
+    <title>Title of RFC 9110: A Protocol</title>
+      <author fullname="M. Beurdouche" initials="M." surname="Beurdouche"><organization>Example Corp</organization></author>
+    <date month="April" year="2016"/>
+      <abstract>
+        <t>This document describes protocol 9110 &amp; its uses.</t>
+      </abstract>
+  </front>
+  <seriesInfo name="RFC" value="9110"/>
+  <seriesInfo name="DOI" value="10.17487/RFC9110"/>
+</reference>

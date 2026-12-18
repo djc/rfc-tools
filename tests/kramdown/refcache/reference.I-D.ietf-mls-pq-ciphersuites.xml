@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<reference anchor="I-D.ietf-mls-pq-ciphersuites" target="https://datatracker.ietf.org/doc/html/draft-ietf-mls-pq-ciphersuites-01">
+  <front>
+    <title>The ietf-mls-pq-ciphersuites Draft</title>
+      <author fullname="C. Ochtman" initials="C." surname="Ochtman"/>
+    <date day="24" month="August" year="2025"/>
+    <abstract>
+      <t>Abstract of draft-ietf-mls-pq-ciphersuites.</t>
+    </abstract>
+  </front>
+  <seriesInfo name="Internet-Draft" value="draft-ietf-mls-pq-ciphersuites-01"/>
+</reference>

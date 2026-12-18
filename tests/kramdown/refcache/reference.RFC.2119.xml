@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<reference anchor="RFC2119" target="https://www.rfc-editor.org/info/rfc2119">
+  <front>
+    <title>Title of RFC 2119: A Protocol</title>
+      <author fullname="H. Omara" initials="H." surname="Omara"/>
+      <author fullname="D. Kent" initials="D." surname="Kent"><organization/></author>
+      <author fullname="T. Kent" initials="T." surname="Kent"/>
+    <date month="October" year="2017"/>
+  </front>
+  <seriesInfo name="BCP" value="14"/>
+    <seriesInfo name="RFC" value="2119"/>
+  <seriesInfo name="DOI" value="10.17487/RFC2119"/>
+</reference>

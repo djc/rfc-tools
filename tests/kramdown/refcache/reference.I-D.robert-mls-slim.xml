@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<reference anchor="I-D.robert-mls-slim" target="https://datatracker.ietf.org/doc/html/draft-robert-mls-slim-17">
+  <front>
+    <title>The robert-mls-slim Draft</title>
+      <author fullname="H. Ochtman" initials="H." surname="Ochtman"/>
+    <date day="3" month="December" year="2025"/>
+    <abstract>
+      <t>Abstract of draft-robert-mls-slim.</t>
+    </abstract>
+  </front>
+  <seriesInfo name="Internet-Draft" value="draft-robert-mls-slim-17"/>
+</reference>

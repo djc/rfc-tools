@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<reference anchor="RFC9420" target="https://www.rfc-editor.org/info/rfc9420">
+  <front>
+    <title>Title of RFC 9420: A Protocol</title>
+      <author fullname="N. Ochtman" initials="N." surname="Ochtman"><organization>Example Corp</organization></author>
+      <author fullname="E. Omara" initials="E." surname="Omara"><organization/></author>
+      <author fullname="C. Iyengar" initials="C." surname="Iyengar"/>
+      <author fullname="E. Beurdouche" initials="E." surname="Beurdouche"><organization/></author>
+    <date month="March" year="2014"/>
+      <abstract>
+        <t>This document describes protocol 9420 &amp; its uses.</t>
+      </abstract>
+  </front>
+  <seriesInfo name="RFC" value="9420"/>
+  <seriesInfo name="DOI" value="10.17487/RFC9420"/>
+</reference>

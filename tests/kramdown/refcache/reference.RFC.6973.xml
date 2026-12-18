@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<reference anchor="RFC6973" target="https://www.rfc-editor.org/info/rfc6973">
+  <front>
+    <title>Title of RFC 6973: A Protocol</title>
+      <author fullname="P. Omara" initials="P." surname="Omara"><organization/></author>
+      <author fullname="A. Cohn-Gordon" initials="A." surname="Cohn-Gordon"/>
+      <author fullname="O. Kent" initials="O." surname="Kent"><organization>Example Corp</organization></author>
+      <author fullname="E. Cohn-Gordon" initials="E." surname="Cohn-Gordon"/>
+    <date month="June" year="1997"/>
+      <abstract>
+        <t>This document describes protocol 6973 &amp; its uses.</t>
+      </abstract>
+  </front>
+  <seriesInfo name="RFC" value="6973"/>
+  <seriesInfo name="DOI" value="10.17487/RFC6973"/>
+</reference>

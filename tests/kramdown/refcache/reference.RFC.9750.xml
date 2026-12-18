@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<reference anchor="RFC9750" target="https://www.rfc-editor.org/info/rfc9750">
+  <front>
+    <title>Title of RFC 9750: A Protocol</title>
+      <author fullname="D. Østergaard" initials="D." surname="Østergaard"><organization/></author>
+    <date month="September" year="2013"/>
+  </front>
+  <seriesInfo name="RFC" value="9750"/>
+  <seriesInfo name="DOI" value="10.17487/RFC9750"/>
+</reference>

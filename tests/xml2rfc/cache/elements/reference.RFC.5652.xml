@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<reference xmlns:xi="http://www.w3.org/2001/XInclude" anchor="RFC5652" target="https://www.rfc-editor.org/info/rfc5652">
+            <front>
+              <title>Cryptographic Message Syntax (CMS)</title>
+              <author fullname="R. Housley" initials="R." surname="Housley"/>
+              <date month="September" year="2009"/>
+              <abstract>
+                <t>This document describes the Cryptographic Message Syntax (CMS). This syntax is used to digitally sign, digest, authenticate, or encrypt arbitrary message content. [STANDARDS-TRACK]</t>
+              </abstract>
+            </front>
+            <seriesInfo name="STD" value="70"/>
+            <seriesInfo name="RFC" value="5652"/>
+            <seriesInfo name="DOI" value="10.17487/RFC5652"/>
+          </reference>

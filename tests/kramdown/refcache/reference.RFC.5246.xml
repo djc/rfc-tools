@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<reference anchor="RFC5246" target="https://www.rfc-editor.org/info/rfc5246">
+  <front>
+    <title>Title of RFC 5246: A Protocol</title>
+      <author fullname="K. Beurdouche" initials="K." surname="Beurdouche"><organization>Example Corp</organization></author>
+      <author fullname="P. Robert" initials="P." surname="Robert"/>
+      <author fullname="J. Kent" initials="J." surname="Kent"><organization/></author>
+    <date month="March" year="2021"/>
+  </front>
+  <seriesInfo name="RFC" value="5246"/>
+  <seriesInfo name="DOI" value="10.17487/RFC5246"/>
+</reference>
